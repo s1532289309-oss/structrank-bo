@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1037.52pt" height="442.944pt" viewBox="0 0 1037.52 442.944" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T23:29:56.712614</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 442.944 
+L 1037.52 442.944 
+L 1037.52 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 38.91672 375.74784 
+L 236.37888 375.74784 
+Q 252.7488 375.74784 252.7488 368.891136 
+L 252.7488 69.767424 
+Q 252.7488 62.91072 236.37888 62.91072 
+L 38.91672 62.91072 
+Q 22.5468 62.91072 22.5468 69.767424 
+L 22.5468 368.891136 
+Q 22.5468 375.74784 38.91672 375.74784 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #f8fafc; stroke: #94a3b8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 50.17104 174.33216 
+L 225.12456 174.33216 
+Q 237.402 174.33216 237.402 169.189632 
+L 237.402 108.764928 
+Q 237.402 103.6224 225.12456 103.6224 
+L 50.17104 103.6224 
+Q 37.8936 103.6224 37.8936 108.764928 
+L 37.8936 169.189632 
+Q 37.8936 174.33216 50.17104 174.33216 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #eff6ff; stroke: #3775ba; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 50.17104 262.18368 
+L 225.12456 262.18368 
+Q 237.402 262.18368 237.402 257.041152 
+L 237.402 192.331008 
+Q 237.402 187.18848 225.12456 187.18848 
+L 50.17104 187.18848 
+Q 37.8936 187.18848 37.8936 192.331008 
+L 37.8936 257.041152 
+Q 37.8936 262.18368 50.17104 262.18368 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 50.17104 362.89152 
+L 225.12456 362.89152 
+Q 237.402 362.89152 237.402 357.748992 
+L 237.402 280.182528 
+Q 237.402 275.04 225.12456 275.04 
+L 50.17104 275.04 
+Q 37.8936 275.04 37.8936 280.182528 
+L 37.8936 357.748992 
+Q 37.8936 362.89152 50.17104 362.89152 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #fefce8; stroke: #b45309; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 297.76608 375.74784 
+L 502.39008 375.74784 
+Q 518.76 375.74784 518.76 368.891136 
+L 518.76 69.767424 
+Q 518.76 62.91072 502.39008 62.91072 
+L 297.76608 62.91072 
+Q 281.39616 62.91072 281.39616 69.767424 
+L 281.39616 368.891136 
+Q 281.39616 375.74784 297.76608 375.74784 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #f8fafc; stroke: #94a3b8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 309.0204 193.61664 
+L 491.13576 193.61664 
+Q 503.4132 193.61664 503.4132 188.474112 
+L 503.4132 108.764928 
+Q 503.4132 103.6224 491.13576 103.6224 
+L 309.0204 103.6224 
+Q 296.74296 103.6224 296.74296 108.764928 
+L 296.74296 188.474112 
+Q 296.74296 193.61664 309.0204 193.61664 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #fdf2f8; stroke: #9d174d; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 309.0204 290.03904 
+L 491.13576 290.03904 
+Q 503.4132 290.03904 503.4132 284.896512 
+L 503.4132 211.615488 
+Q 503.4132 206.47296 491.13576 206.47296 
+L 309.0204 206.47296 
+Q 296.74296 206.47296 296.74296 211.615488 
+L 296.74296 284.896512 
+Q 296.74296 290.03904 309.0204 290.03904 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #ecfdf5; stroke: #047857; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 309.0204 362.89152 
+L 491.13576 362.89152 
+Q 503.4132 362.89152 503.4132 357.748992 
+L 503.4132 308.037888 
+Q 503.4132 302.89536 491.13576 302.89536 
+L 309.0204 302.89536 
+Q 296.74296 302.89536 296.74296 308.037888 
+L 296.74296 357.748992 
+Q 296.74296 362.89152 309.0204 362.89152 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #eef2ff; stroke: #4338ca; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 563.77728 375.74784 
+L 764.3088 375.74784 
+Q 780.67872 375.74784 780.67872 368.891136 
+L 780.67872 69.767424 
+Q 780.67872 62.91072 764.3088 62.91072 
+L 563.77728 62.91072 
+Q 547.40736 62.91072 547.40736 69.767424 
+L 547.40736 368.891136 
+Q 547.40736 375.74784 563.77728 375.74784 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #f8fafc; stroke: #94a3b8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 575.0316 193.61664 
+L 753.05448 193.61664 
+Q 765.33192 193.61664 765.33192 188.474112 
+L 765.33192 108.764928 
+Q 765.33192 103.6224 753.05448 103.6224 
+L 575.0316 103.6224 
+Q 562.75416 103.6224 562.75416 108.764928 
+L 562.75416 188.474112 
+Q 562.75416 193.61664 575.0316 193.61664 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #fef2f2; stroke: #b64342; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 575.0316 290.03904 
+L 753.05448 290.03904 
+Q 765.33192 290.03904 765.33192 284.896512 
+L 765.33192 211.615488 
+Q 765.33192 206.47296 753.05448 206.47296 
+L 575.0316 206.47296 
+Q 562.75416 206.47296 562.75416 211.615488 
+L 562.75416 284.896512 
+Q 562.75416 290.03904 575.0316 290.03904 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #fff7ed; stroke: #c2410c; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 575.0316 362.89152 
+L 753.05448 362.89152 
+Q 765.33192 362.89152 765.33192 357.748992 
+L 765.33192 308.037888 
+Q 765.33192 302.89536 753.05448 302.89536 
+L 575.0316 302.89536 
+Q 562.75416 302.89536 562.75416 308.037888 
+L 562.75416 357.748992 
+Q 562.75416 362.89152 575.0316 362.89152 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #f1f5f9; stroke: #334155; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 825.696 375.74784 
+L 998.60328 375.74784 
+Q 1014.9732 375.74784 1014.9732 368.891136 
+L 1014.9732 69.767424 
+Q 1014.9732 62.91072 998.60328 62.91072 
+L 825.696 62.91072 
+Q 809.32608 62.91072 809.32608 69.767424 
+L 809.32608 368.891136 
+Q 809.32608 375.74784 825.696 375.74784 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #f8fafc; stroke: #94a3b8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 835.9272 191.47392 
+L 988.37208 191.47392 
+Q 1000.64952 191.47392 1000.64952 186.331392 
+L 1000.64952 108.764928 
+Q 1000.64952 103.6224 988.37208 103.6224 
+L 835.9272 103.6224 
+Q 823.64976 103.6224 823.64976 108.764928 
+L 823.64976 186.331392 
+Q 823.64976 191.47392 835.9272 191.47392 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #eff6ff; stroke: #1d4ed8; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 835.9272 281.46816 
+L 988.37208 281.46816 
+Q 1000.64952 281.46816 1000.64952 276.325632 
+L 1000.64952 209.472768 
+Q 1000.64952 204.33024 988.37208 204.33024 
+L 835.9272 204.33024 
+Q 823.64976 204.33024 823.64976 209.472768 
+L 823.64976 276.325632 
+Q 823.64976 281.46816 835.9272 281.46816 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #f5f3ff; stroke: #6d28d9; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 835.9272 362.89152 
+L 988.37208 362.89152 
+Q 1000.64952 362.89152 1000.64952 357.748992 
+L 1000.64952 299.467008 
+Q 1000.64952 294.32448 988.37208 294.32448 
+L 835.9272 294.32448 
+Q 823.64976 294.32448 823.64976 299.467008 
+L 823.64976 357.748992 
+Q 823.64976 362.89152 835.9272 362.89152 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #ecfdf5; stroke: #059669; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 32.778 428.030208 
+L 528.9912 428.030208 
+Q 539.2224 428.030208 539.2224 423.744768 
+L 539.2224 394.603776 
+Q 539.2224 390.318336 528.9912 390.318336 
+L 32.778 390.318336 
+Q 22.5468 390.318336 22.5468 394.603776 
+L 22.5468 423.744768 
+Q 22.5468 428.030208 32.778 428.030208 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #f1f5f9; stroke: #cbd5e1; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #0f172a" x="518.76" y="26.719047" transform="rotate(-0 518.76 26.719047)">StructRank-BO: Structure-Guided Multi-Prior Rank-Consistent Bayesian Optimization for Ultra-Low-N Directed Evolution</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.8px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #475569" x="518.76" y="42.903432" transform="rotate(-0 518.76 42.903432)">Closed-loop protein engineering strictly within &lt;=10 DBTL rounds and &lt;=100 variants (primary protocol: N0 = 8 + 8 rounds x 8 = 72 wet-lab evaluations)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #0f4d92" x="137.6478" y="77.563077" transform="rotate(-0 137.6478 77.563077)">1. Structure + Sequence Priors</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #475569" x="137.6478" y="91.446948" transform="rotate(-0 137.6478 91.446948)">Verified 3D PDB/AF2 Alignment (100% Site Cov.)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #0f4d92" x="137.6478" y="118.65222" transform="rotate(-0 137.6478 118.65222)">Sequence Evolutionary Expert</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.5px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #1e3a5f" transform="translate(81.800339 135.371945)">ESM-2 (650M) Masked Marginals</text>
+    <text style="font-size: 7.5px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #1e3a5f" transform="translate(78.560105 144.321145)">z_ESM2(x) + Contextual phi_ESM2</text>
+   </g>
+   <g id="text_7">
+    <text style="font-style: italic; font-size: 6.9px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #3775ba" x="137.6478" y="166.689567" transform="rotate(-0 137.6478 166.689567)">Strong on conservation (Pab1, TrpB)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #0f766e" x="137.6478" y="202.179581" transform="rotate(-0 137.6478 202.179581)">3D Inverse-Folding Expert</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #134e4a" transform="translate(95.858722 218.579579)">ProteinMPNN (v_48_020)</text>
+    <text style="font-size: 7.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #134e4a" transform="translate(74.866659 226.832)">z_MPNN + Pairwise 3D Epistasis J_pq</text>
+    <text style="font-size: 7.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #134e4a" transform="translate(72.624191 234.998875)">+ 3D Backbone Embeddings phi_MPNN</text>
+   </g>
+   <g id="text_10">
+    <text style="font-style: italic; font-size: 6.9px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #0f766e" x="137.6478" y="255.398175" transform="rotate(-0 137.6478 255.398175)">Strong on fold/packing (avGFP, GB1)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #92400e" x="137.6478" y="290.06982" transform="rotate(-0 137.6478 290.06982)">3D Contact Graph &amp; Geo Physics</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #78350f" transform="translate(84.096597 311.33843)">C_beta Distance Matrix D_pq (A)</text>
+    <text style="font-size: 7.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #78350f" transform="translate(65.340159 319.783275)">Contact Adjacency A_pq = exp(-D^2/2s_d^2)</text>
+    <text style="font-size: 7.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #78350f" transform="translate(74.965323 328.22812)">Burial CN10, HSE &amp; Clash Prior z_geo</text>
+   </g>
+   <g id="text_13">
+    <text style="font-style: italic; font-size: 6.9px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #b45309" x="137.6478" y="354.860813" transform="rotate(-0 137.6478 354.860813)">Enables zero-GPU Geo+Seq mode</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #0f4d92" x="400.07808" y="77.50214" transform="rotate(-0 400.07808 77.50214)">2. 3D Contact &amp; ARD Prior Kernel</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #475569" x="400.07808" y="91.445167" transform="rotate(-0 400.07808 91.445167)">K_total = K_prior + K_site + K_contact + K_res</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #9d174d" x="400.07808" y="118.626345" transform="rotate(-0 400.07808 118.626345)">Non-Negative ARD Prior Gate</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.1px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #831843" transform="translate(337.537064 144.077971)">mu0_m &gt;= 0 (collinearity-immune cone)</text>
+    <text style="font-size: 7.1px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #831843" transform="translate(328.000322 152.549879)">K_prior = Sum_m tau_m^2 psi_m(x) psi_m(x')</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #6b21a8" transform="translate(327.716127 177.364434)">Propagates modality disagreement to sigma(x)</text>
+    <text style="font-size: 7px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #6b21a8" transform="translate(332.488705 185.207442)">&amp; shrinks anti-correlated priors (tau_m -&gt; 0)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #047857" x="400.07808" y="221.531374" transform="rotate(-0 400.07808 221.531374)">3D Contact-Graph Epistatic Kernel</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7.4px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #065f46" transform="translate(335.080642 246.907976)">K_contact ~ Sum_{p&lt;q} A_pq(sigma_d)</text>
+    <text style="font-size: 7.4px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #065f46" transform="translate(335.944939 255.576244)">            * k_aa(x_p,x'_p) k_aa(x_q,x'_q)</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 7px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #047857" transform="translate(336.667924 277.22585)">Focuses ultra-low-N capacity on spatially</text>
+    <text style="font-size: 7px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #047857" transform="translate(330.527064 284.962217)">proximal residue couplings + edge attribution</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 8.1px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #3730a3" x="400.07808" y="316.994264" transform="rotate(-0 400.07808 316.994264)">Site Main-Effect + Residual Matern-5/2</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7.1px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #312e81" transform="translate(324.99558 341.337425)">Georgiev-blended K_site + ARD block-weighted</text>
+    <text style="font-size: 7.1px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #312e81" transform="translate(320.297377 349.550905)">Matern-5/2 over [phi_seq | phi_ESM2 | phi_MPNN]</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #b64342" x="664.04304" y="77.50214" transform="rotate(-0 664.04304 77.50214)">3. Rank-Consistent Preference GP</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #475569" x="664.04304" y="91.446948" transform="rotate(-0 664.04304 91.446948)">Zero Warping Params | Exact Invariance</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #991b1b" x="664.04304" y="118.626345" transform="rotate(-0 664.04304 118.626345)">Stratified ESS Top-Heavy Pairs</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7.1px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #7f1d1d" transform="translate(594.889595 139.99541)">60% Active-vs-Active + 40% Active-vs-Dead</text>
+    <text style="font-size: 7.1px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #7f1d1d" transform="translate(592.622587 148.229058)">w_ij ~ DCG(rank_i), Sum w_ij = kappa N_info</text>
+    <text style="font-size: 7.1px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #7f1d1d" transform="translate(607.746696 156.545909)">Tie classes: dead floor &amp; ceiling ties</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #b64342" x="664.04304" y="184.71429" transform="rotate(-0 664.04304 184.71429)">Prevents O(N^2) posterior collapse!</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #9a3412" x="664.04304" y="221.504843" transform="rotate(-0 664.04304 221.504843)">Drift-Aware Laplace &amp; Implicit Diff</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #7c2d12" transform="translate(589.398727 244.14683)">Within: sigma_w = 1  |  Cross: sqrt(1+s_drift^2)</text>
+    <text style="font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #7c2d12" transform="translate(614.019352 252.475992)">PSD Graph Laplacian H(f) &gt;= 0</text>
+    <text style="font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #7c2d12" transform="translate(599.723415 260.805155)">Damped Newton (6-8 iters) + 1-Step IFT</text>
+   </g>
+   <g id="text_31">
+    <text style="font-style: italic; font-size: 6.9px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #c2410c" x="664.04304" y="282.436877" transform="rotate(-0 664.04304 282.436877)">Depth-16 CF tail exact on u in [-500, 500]</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #0f172a" x="664.04304" y="317.020186" transform="rotate(-0 664.04304 317.020186)">Exact Invariance Guarantees</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 7px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #334155" transform="translate(604.388274 337.422409)">Thm 1: Strictly concave unique MAP f*</text>
+    <text style="font-size: 7px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #334155" transform="translate(594.505696 345.41829)">Thm 2: Exact invariance (&lt;1e-10) to arbitrary</text>
+    <text style="font-size: 7px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #334155" transform="translate(596.159993 353.414171)">monotonic epistasis g(y) &amp; round drift g_r(y)</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #0f4d92" x="912.14964" y="77.50214" transform="rotate(-0 912.14964 77.50214)">4. Horizon H-IDPP &amp; DBTL</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #475569" x="912.14964" y="91.411917" transform="rotate(-0 912.14964 91.411917)">Tiny Batches B = 8 x 8 Rounds</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #1e40af" x="912.14964" y="118.626345" transform="rotate(-0 912.14964 118.626345)">Horizon Quality &amp; Anchor</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 7.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #1e3a8a" transform="translate(864.372281 141.144594)">beta_t: 2.0 -&gt; 0.45 (round t/T)</text>
+    <text style="font-size: 7.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #1e3a8a" transform="translate(877.356015 149.606891)">gamma_t: 0.22 -&gt; 0.0</text>
+    <text style="font-size: 7.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #1e3a8a" transform="translate(878.278781 158.15802)">Slot 0: argmax mu(x)</text>
+   </g>
+   <g id="text_38">
+    <text style="font-style: italic; font-size: 6.9px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #1d4ed8" x="912.14964" y="182.544078" transform="rotate(-0 912.14964 182.544078)">Exploit peak without waste</text>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #5b21b6" x="912.14964" y="219.338076" transform="rotate(-0 912.14964 219.338076)">Posterior MAP k-DPP</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 7.1px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #4c1d95" transform="translate(870.309562 242.847634)">d2 = det C_{S+i} / det C_S</text>
+    <text style="font-size: 7.1px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #4c1d95" transform="translate(874.561242 251.164485)">mu + beta_t*sd*sqrt(d2)</text>
+    <text style="font-size: 7.1px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #4c1d95" transform="translate(872.587109 259.481336)">   + 0.5*gamma_t*log(d2)</text>
+   </g>
+   <g id="text_41">
+    <text style="font-style: italic; font-size: 6.9px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #6d28d9" x="912.14964" y="274.681038" transform="rotate(-0 912.14964 274.681038)">Zero redundant clones in B=8</text>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle; fill: #065f46" x="912.14964" y="310.134935" transform="rotate(-0 912.14964 310.134935)">Low-Throughput Wet-Lab</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #064e3b" transform="translate(867.028702 331.569806)">Assay B = 8 variants / round</text>
+    <text style="font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #064e3b" transform="translate(859.934452 339.898968)">(HPLC / Kinetics / Fluorescence)</text>
+    <text style="font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #064e3b" transform="translate(877.939515 348.228131)">Returns (y_r, round r)</text>
+   </g>
+   <g id="text_44">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #065f46" transform="translate(680.853341 414.320303)">Closed-Loop DBTL Feedback (t = 1 ... 8, total N = 72 &lt;= 100)</text>
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #065f46" transform="translate(677.628091 423.388825)">Append (x_new, y_new, r = t) &amp; Update ARD + Rank Posterior</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 7.1px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #334155" transform="translate(119.638608 406.694852)">Evaluated across 10 Real Wet-Lab Protein Landscapes (629,825 variants: 7 SSMuLA + 3 ProteinGym)</text>
+    <text style="font-size: 7.1px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #334155" transform="translate(114.497209 415.327942)">Head-to-head vs. TobitGE-BO (ESM-2 &amp; Multimodal), StdGP-UCB, RankMLP, Boost/DNN-Ens &amp; AdaLead</text>
+   </g>
+   <g id="line2d_1">
+    <path d="M 912.14964 362.89152 
+L 912.14964 398.032128 
+" clip-path="url(#p1f2137cbf3)" style="fill: none; stroke: #059669; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 912.14964 398.032128 
+L 664.04304 398.032128 
+" clip-path="url(#p1f2137cbf3)" style="fill: none; stroke: #059669; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 254.745583 217.18656 
+Q 267.070499 217.18656 277.487373 217.18656 
+" clip-path="url(#p1f2137cbf3)" style="fill: none; stroke: #0f4d92; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 270.987373 213.18656 
+L 277.487373 217.18656 
+L 270.987373 221.18656 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #0f4d92; stroke: #0f4d92; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 520.756783 217.18656 
+Q 533.081699 217.18656 543.498573 217.18656 
+" clip-path="url(#p1f2137cbf3)" style="fill: none; stroke: #b64342; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 536.998573 213.18656 
+L 543.498573 217.18656 
+L 536.998573 221.18656 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #b64342; stroke: #b64342; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 782.675503 217.18656 
+Q 795.000419 217.18656 805.417293 217.18656 
+" clip-path="url(#p1f2137cbf3)" style="fill: none; stroke: #6d28d9; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 798.917293 213.18656 
+L 805.417293 217.18656 
+L 798.917293 221.18656 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #6d28d9; stroke: #6d28d9; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 664.04304 396.032744 
+Q 664.04304 386.888195 664.04304 379.651687 
+" clip-path="url(#p1f2137cbf3)" style="fill: none; stroke: #059669; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 660.04304 386.151687 
+L 664.04304 379.651687 
+L 668.04304 386.151687 
+z
+" clip-path="url(#p1f2137cbf3)" style="fill: #059669; stroke: #059669; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1f2137cbf3">
+   <rect x="7.2" y="7.2" width="1023.12" height="428.544"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,6 @@
+transform,max_abs_mu_diff,max_abs_sd_diff,lml_diff
+Identity (y),0.0,0.0,0.0
+Cubic (y^3),0.0,0.0,0.0
+Exponential (exp(4y)-1),0.0,0.0,0.0
+Logarithmic (log(1+50y)),0.0,0.0,0.0
+Sigmoid (1/(1+exp(-8(y-0.3)))),0.0,0.0,0.0
