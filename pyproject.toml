@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "structrank-bo"
+version = "0.1.0"
+description = "Structure-Guided Multi-Prior Rank-Consistent Bayesian Optimization for Ultra-Low-N Directed Evolution"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pandas>=2.0",
+    "scikit-learn>=1.3",
+    "torch>=2.1",
+    "matplotlib>=3.7",
+    "seaborn>=0.12",
+    "requests>=2.28",
+    "tqdm>=4.65",
+    "fair-esm>=2.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["structrank_bo*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
